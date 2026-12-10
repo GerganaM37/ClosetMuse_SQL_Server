@@ -1,0 +1,5 @@
+# Copy this file to database.properties and enter the SQL Server login details.
+# Keep database.properties private; do not commit it to GitHub.
+db.url=jdbc:sqlserver://localhost:1433;databaseName=ClosetMuse;encrypt=true;trustServerCertificate=true;
+db.user=closetmuse_app
+db.password=CHANGE_THIS_PASSWORD
